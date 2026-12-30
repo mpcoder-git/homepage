@@ -1,11 +1,282 @@
-<html>
+<!DOCTYPE html>
+<html lang="ru">
 <head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>mpcoder - Software Developer</title>
+    <style>
+        * {
+            margin: 0;
+            padding: 0;
+            box-sizing: border-box;
+        }
 
+        body {
+            font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+            background: linear-gradient(135deg, #0f0c29, #302b63, #24243e);
+            color: #e0e0e0;
+            line-height: 1.6;
+            overflow-x: hidden;
+        }
+
+        .container {
+            max-width: 1200px;
+            margin: 0 auto;
+            padding: 0 20px;
+        }
+
+        header {
+            padding: 100px 0 50px;
+            text-align: center;
+            animation: fadeInDown 1s ease;
+        }
+
+        h1 {
+            font-size: 3.5rem;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            -webkit-background-clip: text;
+            -webkit-text-fill-color: transparent;
+            background-clip: text;
+            margin-bottom: 10px;
+            font-weight: 700;
+        }
+
+        .subtitle {
+            font-size: 1.3rem;
+            color: #a0a0a0;
+            margin-bottom: 30px;
+        }
+
+        .section {
+            padding: 60px 0;
+            animation: fadeIn 1s ease;
+        }
+
+        .section-title {
+            font-size: 2.2rem;
+            margin-bottom: 40px;
+            text-align: center;
+            color: #667eea;
+            position: relative;
+        }
+
+        .section-title::after {
+            content: '';
+            display: block;
+            width: 60px;
+            height: 3px;
+            background: linear-gradient(90deg, #667eea 0%, #764ba2 100%);
+            margin: 15px auto 0;
+        }
+
+        .skills-grid {
+            display: grid;
+            grid-template-columns: repeat(auto-fit, minmax(250px, 1fr));
+            gap: 30px;
+            margin-top: 40px;
+        }
+
+        .skill-card {
+            background: rgba(255, 255, 255, 0.05);
+            border: 1px solid rgba(255, 255, 255, 0.1);
+            border-radius: 15px;
+            padding: 30px;
+            text-align: center;
+            transition: all 0.3s ease;
+            backdrop-filter: blur(10px);
+        }
+
+        .skill-card:hover {
+            transform: translateY(-10px);
+            background: rgba(255, 255, 255, 0.08);
+            box-shadow: 0 10px 30px rgba(102, 126, 234, 0.3);
+        }
+
+        .skill-icon {
+            font-size: 3rem;
+            margin-bottom: 15px;
+            display: block;
+        }
+
+        .skill-name {
+            font-size: 1.4rem;
+            font-weight: 600;
+            margin-bottom: 10px;
+            color: #667eea;
+        }
+
+        .skill-description {
+            color: #b0b0b0;
+            font-size: 0.95rem;
+        }
+
+        .about-text {
+            max-width: 800px;
+            margin: 0 auto;
+            text-align: center;
+            font-size: 1.1rem;
+            color: #c0c0c0;
+            line-height: 1.8;
+        }
+
+        .contact-links {
+            display: flex;
+            justify-content: center;
+            gap: 30px;
+            margin-top: 40px;
+            flex-wrap: wrap;
+        }
+
+        .contact-link {
+            display: inline-flex;
+            align-items: center;
+            gap: 10px;
+            padding: 15px 30px;
+            background: rgba(102, 126, 234, 0.2);
+            border: 1px solid #667eea;
+            border-radius: 50px;
+            color: #667eea;
+            text-decoration: none;
+            font-weight: 600;
+            transition: all 0.3s ease;
+        }
+
+        .contact-link:hover {
+            background: #667eea;
+            color: white;
+            transform: scale(1.05);
+            box-shadow: 0 5px 20px rgba(102, 126, 234, 0.4);
+        }
+
+        footer {
+            text-align: center;
+            padding: 40px 0;
+            color: #808080;
+            border-top: 1px solid rgba(255, 255, 255, 0.1);
+            margin-top: 60px;
+        }
+
+        @keyframes fadeIn {
+            from {
+                opacity: 0;
+            }
+            to {
+                opacity: 1;
+            }
+        }
+
+        @keyframes fadeInDown {
+            from {
+                opacity: 0;
+                transform: translateY(-30px);
+            }
+            to {
+                opacity: 1;
+                transform: translateY(0);
+            }
+        }
+
+        @media (max-width: 768px) {
+            h1 {
+                font-size: 2.5rem;
+            }
+
+            .subtitle {
+                font-size: 1.1rem;
+            }
+
+            .section-title {
+                font-size: 1.8rem;
+            }
+
+            .skills-grid {
+                grid-template-columns: 1fr;
+            }
+
+            .contact-links {
+                flex-direction: column;
+                align-items: center;
+            }
+        }
+    </style>
 </head>
 <body>
+    <header>
+        <div class="container">
+            
+            <h1>mpcoder</h1>
+            <div class="avatar-container">
+                <img src="avatar.png" alt="mpcoder avatar" class="avatar">
+            </div>
+            <p class="subtitle">Software Developer</p>
+        </div>
+    </header>
 
-	mpcoder page
-	
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Обо мне</h2>
+            <p class="about-text">
+                Опытный разработчик программного обеспечения, специализирующийся на создании надежных и масштабируемых решений. 
+                Работаю с различными технологиями и языками программирования, постоянно совершенствуя свои навыки и изучая новые подходы к разработке.
+            </p>
+        </div>
+    </section>
 
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Технологии</h2>
+            <div class="skills-grid">
+                <div class="skill-card">
+                    <span class="skill-icon">🟣</span>
+                    <h3 class="skill-name">C#</h3>
+                    <p class="skill-description">Разработка приложений на платформе .NET, .NET Framework, Desktop приложения и консольные утилиты, приложения для работы с базами данных</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">🔵</span>
+                    <h3 class="skill-name">Golang</h3>
+                    <p class="skill-description">Создание высокопроизводительных микросервисов, API и системных решений с использованием Go</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">🐍</span>
+                    <h3 class="skill-name">Python</h3>
+                    <p class="skill-description">Автоматизация, веб-разработка, анализ данных и создание скриптов для решения различных задач</p>
+                </div>
+
+                <div class="skill-card">
+                    <span class="skill-icon">🟡</span>
+                    <h3 class="skill-name">1C</h3>
+                    <p class="skill-description">Разработка и поддержка бизнес-приложений, интеграции и автоматизация бизнес-процессов</p>
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <section class="section">
+        <div class="container">
+            <h2 class="section-title">Контакты</h2>
+            <div class="contact-links">
+                <a href="https://github.com/mpcoder-git" class="contact-link" target="_blank">
+                    <span>📦</span>
+                    <span>GitHub</span>
+                </a>
+                <a href="mailto:mpcoder@mail.ru" class="contact-link">
+                    <span>✉️</span>
+                    <span>Email</span>
+                </a>
+                <a href="https://t.me/OMPavel" class="contact-link" target="_blank">
+                    <span>💬</span>
+                    <span>Telegram</span>
+                </a>
+            </div>
+        </div>
+    </section>
+
+    <footer>
+        <div class="container">
+            <p>&copy; 2026 mpcoder. All rights reserved.</p>
+        </div>
+    </footer>
 </body>
 </html>
